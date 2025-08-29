@@ -1,0 +1,18 @@
+.navbars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    width: 300px;
+    margin-left: 20px;
+}
+.profile{
+   width: 40px; 
+   margin-right: 50px;
+   cursor: pointer;
+}
+.admin-panel{
+    font-size: 17px;
+    margin-right: 230px;
+}
